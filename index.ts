@@ -111,7 +111,6 @@ app.get("/health", (c) => {
     db.query("SELECT 1").get();
     return c.json({
       status: "ok",
-      number: 901,
     });
   } catch {
     return c.json({ status: "unavailable" }, 503);
