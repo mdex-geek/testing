@@ -112,7 +112,6 @@ app.get("/health", (c) => {
     return c.json({
       status: "ok",
       number: 901,
-      msg: "health of testing is working great",
     });
   } catch {
     return c.json({ status: "unavailable" }, 503);
