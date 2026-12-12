@@ -109,7 +109,11 @@ app.get("/", (c) =>
 app.get("/health", (c) => {
   try {
     db.query("SELECT 1").get();
-    return c.json({ status: "ok", number: 901 });
+    return c.json({
+      status: "ok",
+      number: 901,
+      msg: "health of testing is working great",
+    });
   } catch {
     return c.json({ status: "unavailable" }, 503);
   }
